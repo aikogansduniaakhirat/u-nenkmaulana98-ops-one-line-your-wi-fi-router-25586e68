@@ -1,0 +1,11 @@
+{
+  "name": "u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a Wi-Fi router confessing it lets its own DHCP lease expire during the finale, because this house renews Ne",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
